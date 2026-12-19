@@ -4,8 +4,6 @@
 
 Code of the paper *"Towards Interactive Image Segmentation by Dynamic and Iterative Spanning Forest"* (DGMM 2021). This repository contains the iDISF implementation and a graphical tool for interactive image segmentation.
 
-<img src="person1.jpg" width="300" alt="Example image">
-
 ## iDISF
 
 Starting from an image labeled with scribbles, iDISF oversamples background seeds and, over the iterations, computes superpixels and removes the ones considered irrelevant. Two removal strategies are available:
